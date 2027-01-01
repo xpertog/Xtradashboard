@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Log in to Xtra</title><link rel="icon" href="/logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Orbitron:wght@800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css"></head><body>
+<header><div><span>XTRA</span><b>Dashboard</b></div><a href="/api/auth/login">Log in</a></header>
+<main>
+<img class="logo" src="/logo.png" alt="Xtra logo">
+<h1>Xtra</h1>
+<p>Protect and manage your Discord server. Log in to open your dashboard.</p>
+<p class="error" id="error" hidden>Login didn’t finish. Please try again.</p>
+<a class="btn" href="/api/auth/login">Login with Discord</a>
+<a class="btn alt" href="https://discord.com/oauth2/authorize?client_id=1048508657748430889&amp;permissions=8&amp;integration_type=0&amp;scope=bot+applications.commands">Invite Xtra</a>
+<small>Protected by Discord OAuth 2.0</small>
+</main>
+<script>if(location.search.includes("error"))document.getElementById("error").hidden=false</script>
+</body></html>
